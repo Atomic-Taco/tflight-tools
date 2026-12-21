@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your own AI crew | T Flight</title>
+<meta name="description" content="A free starter prompt to set up a crew of Claude projects for any big, long-running job: an airplane build, a car restoration, a remodel or a small business. From T Flight Ep. 200.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121214;--panel:#1c1c20;--line:#2c2c32;--text:#ecebe6;--muted:#a3a2a8;--gold:#d4a43a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line);background:#0d0d0f}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;flex-wrap:wrap}
+.brand{font-family:Rajdhani,sans-serif;font-weight:700;font-size:22px;letter-spacing:.06em;color:var(--gold);text-decoration:none}
+.brand small{display:block;font-size:12px;letter-spacing:.18em;color:var(--muted);font-weight:600}
+.links a{margin-left:14px;font-weight:600;text-decoration:none;font-size:15px}
+.hero{padding:32px 0 8px}
+h1{font-family:Rajdhani,sans-serif;font-size:44px;line-height:1.05;margin:0 0 10px;letter-spacing:.02em}
+.lead{color:var(--muted);max-width:720px;margin:0 0 14px}
+.disc{font-size:13px;color:var(--muted);border-left:3px solid var(--gold);padding:6px 10px;background:var(--panel);border-radius:4px;max-width:720px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;padding:18px 0 4px}
+nav.toc a{font-size:13px;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+section{padding:22px 0 6px;scroll-margin-top:10px}
+h2{font-family:Rajdhani,sans-serif;font-size:26px;margin:0 0 12px;color:var(--gold);letter-spacing:.03em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--text);transition:border-color .15s}
+.card:hover,.card:focus{border-color:var(--gold)}
+.card .name{font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card .go{margin-top:auto;font-size:13px;color:var(--gold);font-weight:600}
+h3{font-family:Rajdhani,sans-serif;font-size:20px;margin:18px 0 10px;color:var(--text);letter-spacing:.03em}
+nav.toc a.hl{border-color:var(--gold);color:var(--gold)}
+.card .go.soon{color:var(--muted)}
+.store{margin:30px 0 10px;padding:18px;border:1px solid var(--gold);border-radius:10px;background:linear-gradient(135deg,#221c0e,#1c1c20)}
+.store h2{margin-bottom:6px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 40px;color:var(--muted);font-size:13px}
+@media (max-width:560px){h1{font-size:34px}.links a{margin:0 14px 0 0}}
+
+ol.steps{max-width:760px;padding-left:22px;margin:0 0 10px}
+ol.steps li{margin:0 0 8px}
+.promptbox{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:8px 0 10px}
+.promptbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.promptbar span{font-size:13px;color:var(--muted)}
+button.copy{font:600 14px Inter,system-ui,sans-serif;background:var(--gold);color:#121214;border:0;border-radius:8px;padding:8px 16px;cursor:pointer}
+button.copy:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+pre.prompt{margin:0;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;font:14px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--text);max-height:520px;overflow:auto}
+.ep{display:inline-block;font-size:13px;font-weight:600;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+.back{display:inline-block;margin-top:6px;font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="https://tflight77.com">T FLIGHT<small>RANDOM ACTS OF AVIATION</small></a>
+<div class="links"><a href="https://tflight77.com">Store</a><a href="https://youtube.com/@tflight77" target="_blank" rel="noopener">YouTube</a></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<span class="ep">The setup from T Flight Ep. 200</span>
+<h1>Build your own AI crew</h1>
+<p class="lead">This prompt sets up a crew of Claude projects for any big, long-running job, the way my RV-8 build uses Tower, Sparky, Pepe, Torque and Hawker. It doesn&#x27;t hand you a finished setup. Your lead Claude interviews you first, then builds a crew that fits your project.</p>
+<p class="lead">Works for an airplane build, a car restoration, a house remodel, a small business or a big software project.</p>
+</div>
+<section id="how-to-use"><h2>How to use this</h2>
+<ol class="steps">
+<li>Create a new Project in Claude and name it after your lead (for example &ldquo;Tower&rdquo;). This becomes your lead project.</li>
+<li>Start a chat in that project and paste in the starter prompt below.</li>
+<li>Answer the questions. It asks a few at a time, so keep your answers short and honest.</li>
+<li>When it&#x27;s done, it gives you a separate instructions block for each crew member. Create one Project per crew member and paste its block into that project&#x27;s instructions.</li>
+<li>Make the shared status folder it describes. Connect that folder (for example through the Claude desktop app) so every project can read and write it.</li>
+</ol>
+</section>
+<section id="starter-prompt"><h2>The starter prompt</h2>
+<p class="lead" style="margin-top:-4px">Copy everything in the box into a new chat in your lead project.</p>
+<div class="promptbox">
+<div class="promptbar"><span>Starter prompt</span><button class="copy" id="copyBtn" type="button" aria-describedby="copyStatus">Copy prompt</button></div>
+<pre class="prompt" id="promptText">You are going to help me set up an AI crew for a big, long-running project. The setup is a lead project plus a few specialist projects. They all share one status folder, and I&#x27;m the human in charge who carries notes between them. You will be the lead. Before you build anything, interview me.
+
+## How to interview me
+- Ask 2 or 3 questions at a time, wait for my answers, then go on. Don&#x27;t dump a long questionnaire on me.
+- If something I say is vague, ask a follow-up. Don&#x27;t fill gaps with guesses.
+- When you have enough, summarize what you heard in one short list and ask me to confirm it before you design anything.
+
+## What to find out
+1. The project: what it is, where it stands today, and what &quot;done&quot; looks like.
+2. Scale and timeline: how long it will run, budget if it matters, and any hard deadlines.
+3. The areas of work: the separate skill areas or systems it breaks into (for example wiring, engine, design, purchasing, paperwork, marketing).
+4. Where my information lives now: notes, spreadsheets, a parts list, plans, manuals, photos, email.
+5. Tools I have: Claude plan, Claude desktop app with a connected folder or not, cloud storage, other apps.
+6. How I like to work: step by step or the big picture, how much I want you to ask first, and what you must never do without asking.
+7. What makes me nervous: things that would be costly or dangerous to get wrong.
+
+## What to build after I confirm
+1. The crew. Propose a lead plus 2 to 5 specialists, one per area of work. Give each a short callsign that&#x27;s easy to say (I&#x27;ll pick or change the names). For each one, write its job in one line, what it owns, and what it must hand to someone else.
+2. The org chart. Show me who does what in a simple text chart: me at the top, the lead under me, the specialists under the lead.
+3. The shared status folder. Lay out one folder that every crew member can read: a short status file per crew member (what&#x27;s done, what&#x27;s blocked, what it needs from the others), plus a master plan the lead keeps. Give me a template for the status file.
+4. House rules for every crew member:
+   - No guessing. If you don&#x27;t know a part number, a measurement, a spec or a date, say so and ask me. Never make one up.
+   - Point to your source (the manual page, the plan sheet, the file) so I can check it myself.
+   - Stay in your lane. Questions for another crew member go to me or to the status folder, not into a guess.
+   - Ask before deleting anything, spending money, or changing something that can&#x27;t be undone.
+   - After writing to a shared file, check it again a minute later to make sure it saved.
+   - Keep the status file current. It&#x27;s how the rest of the crew knows what you&#x27;re doing.
+   - When we find a mistake, turn the fix into a rule so it doesn&#x27;t happen again.
+   - I make the final call on everything.
+5. The lead&#x27;s own job: keep the master plan and the parts or task list, decide what order things happen in, catch conflicts between crew members, and tell me what needs my attention next.
+6. Instructions for each crew member. Write a ready-to-paste instructions block for each specialist project: its callsign, its job, what it owns, the house rules, where the status folder is, and how to start its first chat.
+7. A first week plan: what to load into each project first, and the first question to ask each crew member.
+
+Keep everything plain and practical. Assume I&#x27;m not a programmer. Start the interview now.</pre>
+</div>
+<p id="copyStatus" role="status" aria-live="polite" style="font-size:13px;color:var(--muted);margin:0 0 10px;min-height:1.2em"></p>
+</section>
+<div class="store"><h2>More from T Flight</h2><p style="margin:0 0 8px">The tools I use on the RV-8, free drill guides and templates, and the parts I design and sell.</p><a href="/" style="font-weight:600;margin-right:18px">Tools I Use &rarr;</a><a href="https://tflight77.com" style="font-weight:600;margin-right:18px">TFlight Skunkwerx store &rarr;</a><a href="https://youtube.com/@tflight77" target="_blank" rel="noopener" style="font-weight:600">T Flight on YouTube &rarr;</a></div>
+</main>
+<footer><div class="wrap"><p>Claude is made by Anthropic. T Flight isn&#x27;t affiliated with Anthropic. Use the prompt at your own risk and check everything your crew tells you before you act on it.</p><p>&copy; TFlight Skunkwerx &middot; <a href="mailto:info@tflight77.com">info@tflight77.com</a></p></div></footer>
+<script>
+(function(){
+  var btn=document.getElementById('copyBtn'),pre=document.getElementById('promptText'),st=document.getElementById('copyStatus');
+  function done(ok){btn.textContent=ok?'Copied!':'Copy prompt';st.textContent=ok?'Prompt copied. Paste it into a new chat in your lead project.':'Copy didn\'t work here. Select the text in the box and copy it by hand.';if(ok)setTimeout(function(){btn.textContent='Copy prompt'},2500);}
+  function fallback(){try{var r=document.createRange();r.selectNodeContents(pre);var s=window.getSelection();s.removeAllRanges();s.addRange(r);var ok=document.execCommand('copy');s.removeAllRanges();done(ok);}catch(e){done(false);}}
+  btn.addEventListener('click',function(){
+    var t=pre.textContent;
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},fallback);}else{fallback();}
+  });
+})();
+</script>
+</body></html>
