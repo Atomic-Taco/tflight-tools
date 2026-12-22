@@ -63,7 +63,7 @@ pre.prompt{margin:0;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;
 <h1>Build your own AI crew</h1>
 <p class="lead">This prompt sets up a crew of Claude projects for any big, long-running job, the way my RV-8 build uses Tower, Sparky, Pepe, Torque and Hawker. It doesn&#x27;t hand you a finished setup. Your lead Claude interviews you first, then builds a crew that fits your project.</p>
 <p class="lead">Works for an airplane build, a car restoration, a house remodel, a small business or a big software project.</p>
-<nav class="toc"><a href="#how-to-use">How to use this</a><a href="#what-you-need">What you need</a><a href="#video-editing" class="hl">Having Claude edit your videos</a><a href="#starter-prompt" class="hl">The starter prompt</a></nav>
+<nav class="toc"><a href="#how-to-use">How to use this</a><a href="#what-you-need">What you need</a><a href="#video-editing" class="hl">Having Claude edit your videos</a><a href="#starter-prompt" class="hl">Crew starter prompt</a><a href="#video-prompt" class="hl">Video editing prompt</a></nav>
 </div>
 <section id="how-to-use"><h2>How to use this</h2>
 <ol class="steps">
@@ -83,7 +83,7 @@ pre.prompt{margin:0;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;
 </ul>
 </section>
 <section id="video-editing"><h2>Having Claude edit your videos</h2>
-<p class="lead" style="margin-top:-4px">This is the routine from the T Flight editing episode. Claude does the edit in its own workspace and hands back a finished video. It doesn&#x27;t drive editing software on your computer.</p>
+<p class="lead" style="margin-top:-4px">This is the routine from the T Flight editing episode. Claude does the edit in its own workspace and hands back a finished video. It doesn&#x27;t drive editing software on your computer. To set it up the first time, use the <a href="#video-prompt">video editing starter prompt</a> further down the page.</p>
 <ol class="steps">
 <li>Copy your camera files into the connected folder, and tell your lead Claude what the video is about.</li>
 <li>While you record, say your notes out loud: &ldquo;cut this out,&rdquo; &ldquo;redo that one,&rdquo; &ldquo;take two.&rdquo; Claude finds them in the transcript.</li>
@@ -98,7 +98,7 @@ pre.prompt{margin:0;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;
 <section id="starter-prompt"><h2>The starter prompt</h2>
 <p class="lead" style="margin-top:-4px">Copy everything in the box into a new chat in your lead project.</p>
 <div class="promptbox">
-<div class="promptbar"><span>Starter prompt</span><button class="copy" id="copyBtn" type="button" aria-describedby="copyStatus">Copy prompt</button></div>
+<div class="promptbar"><span>Starter prompt</span><button class="copy" type="button" data-target="promptText" data-status="copyStatus">Copy prompt</button></div>
 <pre class="prompt" id="promptText">You are going to help me set up an AI crew for a big, long-running project. The setup is a lead project plus a few specialist projects. They all share one status folder, and I&#x27;m the human in charge who carries notes between them. You will be the lead. Before you build anything, interview me.
 
 ## How to interview me
@@ -136,17 +136,56 @@ Keep everything plain and practical. Assume I&#x27;m not a programmer. Start the
 </div>
 <p id="copyStatus" role="status" aria-live="polite" style="font-size:13px;color:var(--muted);margin:0 0 10px;min-height:1.2em"></p>
 </section>
+<section id="video-prompt"><h2>The video editing starter prompt</h2>
+<p class="lead" style="margin-top:-4px">Use this one if you want Claude to edit your videos the way it edits T Flight. Start a new chat in your lead project (or any Claude project) in the Claude desktop app, with your footage folder connected, and paste in everything in the box.</p>
+<div class="promptbox">
+<div class="promptbar"><span>Video editing starter prompt</span><button class="copy" type="button" data-target="videoPromptText" data-status="videoCopyStatus">Copy prompt</button></div>
+<pre class="prompt" id="videoPromptText">I want you to edit my YouTube videos for me. I don&#x27;t want you to drive editing software on my computer. I want you to take in my footage, do the edit yourself, and hand me back a finished video, a thumbnail and everything I need to upload it. Before you build anything, interview me and check what you can actually do in this setup.
+
+## First, check your setup
+- Tell me whether you can see the folder I connected, whether you can run code, and whether you can install free tools such as ffmpeg (video cutting and rendering) and a speech-to-text tool for transcripts.
+- If something is missing, tell me in plain words what to change. Don&#x27;t guess.
+
+## Then interview me
+Ask 2 or 3 questions at a time and wait for my answers.
+1. My channel: what it&#x27;s about, who watches, and a video of mine I like the style of.
+2. How I film: camera, microphones, typical raw length, and where the files will land in the connected folder.
+3. The look: target length, intro or outro clips, music I&#x27;m allowed to use, on-screen text, captions, and anything I never want on screen (other people&#x27;s names, my day job, private screens).
+4. How I want to review: I&#x27;ll watch your whole preview first and send all my notes at once. You change nothing until I say I&#x27;m done, then you fix everything in one pass and give me the time stamp of every change.
+5. The final render: whether you can render full quality where you are, or whether my own computer should do it. If my computer should do it, plan a small script plus a shortcut file I double-click, and explain exactly what it does.
+6. The upload package: title style, description layout, the links and credits that go in every description, how many tags (YouTube allows 500 characters), and the pinned comment.
+7. Anything else I do after posting (a build log, backing up photos, clearing out the footage folder).
+
+Summarize what you heard in one short list and ask me to confirm it before you build.
+
+## Then set it up
+1. A folder layout: where raw footage goes, a working folder for each episode, and an epNNN folder for each finished episode holding the final video, the thumbnail and the upload package.
+2. The edit routine you&#x27;ll follow every episode: transcribe everything with time stamps; find the good takes, the retakes and the notes I say out loud while filming (&quot;cut this out,&quot; &quot;redo that one&quot;); build a small preview for me; then the full-quality final.
+3. If my computer does the final render: write the script and the shortcut file, tell me where they live, and have the script check the finished video&#x27;s length and tell me if anything looks wrong.
+4. A template for the upload package with my standing links and credits, so every episode&#x27;s package comes out the same way.
+5. House rules:
+   - Never cut in the middle of a sentence. Ask before cutting something I explained on camera.
+   - Check that the audio stays in sync with my lips after every render.
+   - Keep text and pop-ups off my face.
+   - Ask before deleting anything, and only clean up after I confirm the video is live.
+   - If you use an AI voice, say so in the description and remind me to turn on YouTube&#x27;s &quot;altered or synthetic content&quot; setting.
+   - Every time something goes wrong, turn the fix into a rule.
+6. Tell me exactly what to do for my first video, one step at a time.
+
+Keep everything plain and practical. Assume I&#x27;m not a programmer.</pre>
+</div>
+<p id="videoCopyStatus" role="status" aria-live="polite" style="font-size:13px;color:var(--muted);margin:0 0 10px;min-height:1.2em"></p>
+</section>
 <div class="store"><h2>More from T Flight</h2><p style="margin:0 0 8px">The tools I use on the RV-8, free drill guides and templates, and the parts I design and sell.</p><a href="/" style="font-weight:600;margin-right:18px">Tools I Use &rarr;</a><a href="https://tflight77.com" style="font-weight:600;margin-right:18px">TFlight Skunkwerx store &rarr;</a><a href="https://youtube.com/@tflight77" target="_blank" rel="noopener" style="font-weight:600">T Flight on YouTube &rarr;</a></div>
 </main>
 <footer><div class="wrap"><p>Claude is made by Anthropic. T Flight isn&#x27;t affiliated with Anthropic. Use the prompt at your own risk and check everything your crew tells you before you act on it.</p><p>&copy; TFlight Skunkwerx &middot; <a href="mailto:info@tflight77.com">info@tflight77.com</a></p></div></footer>
 <script>
 (function(){
-  var btn=document.getElementById('copyBtn'),pre=document.getElementById('promptText'),st=document.getElementById('copyStatus');
-  function done(ok){btn.textContent=ok?'Copied!':'Copy prompt';st.textContent=ok?'Prompt copied. Paste it into a new chat in your lead project.':'Copy didn\'t work here. Select the text in the box and copy it by hand.';if(ok)setTimeout(function(){btn.textContent='Copy prompt'},2500);}
-  function fallback(){try{var r=document.createRange();r.selectNodeContents(pre);var s=window.getSelection();s.removeAllRanges();s.addRange(r);var ok=document.execCommand('copy');s.removeAllRanges();done(ok);}catch(e){done(false);}}
-  btn.addEventListener('click',function(){
-    var t=pre.textContent;
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},fallback);}else{fallback();}
+  document.querySelectorAll('button.copy').forEach(function(btn){
+    var pre=document.getElementById(btn.dataset.target),st=document.getElementById(btn.dataset.status);
+    function done(ok){btn.textContent=ok?'Copied!':'Copy prompt';st.textContent=ok?'Prompt copied. Paste it into a new Claude chat.':'Copy didn\'t work here. Select the text in the box and copy it by hand.';if(ok)setTimeout(function(){btn.textContent='Copy prompt'},2500);}
+    function fallback(){try{var r=document.createRange();r.selectNodeContents(pre);var s=window.getSelection();s.removeAllRanges();s.addRange(r);var ok=document.execCommand('copy');s.removeAllRanges();done(ok);}catch(e){done(false);}}
+    btn.addEventListener('click',function(){var t=pre.textContent;if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},fallback);}else{fallback();}});
   });
 })();
 </script>
