@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Build your own AI crew | T Flight</title>
-<meta name="description" content="A free starter prompt to set up a crew of Claude projects for any big, long-running job: an airplane build, a car restoration, a remodel or a small business. From T Flight Ep. 200.">
+<meta name="description" content="A free starter prompt to set up a crew of Claude projects for any big, long-running job, plus the routine for having Claude edit your videos. From T Flight.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -40,8 +40,8 @@ nav.toc a.hl{border-color:var(--gold);color:var(--gold)}
 footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 40px;color:var(--muted);font-size:13px}
 @media (max-width:560px){h1{font-size:34px}.links a{margin:0 14px 0 0}}
 
-ol.steps{max-width:760px;padding-left:22px;margin:0 0 10px}
-ol.steps li{margin:0 0 8px}
+ol.steps,ul.steps{max-width:760px;padding-left:22px;margin:0 0 10px}
+.steps li{margin:0 0 8px}
 .promptbox{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:8px 0 10px}
 .promptbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
 .promptbar span{font-size:13px;color:var(--muted)}
@@ -71,6 +71,27 @@ pre.prompt{margin:0;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;
 <li>Answer the questions. It asks a few at a time, so keep your answers short and honest.</li>
 <li>When it&#x27;s done, it gives you a separate instructions block for each crew member. Create one Project per crew member and paste its block into that project&#x27;s instructions.</li>
 <li>Make the shared status folder it describes. Connect that folder (for example through the Claude desktop app) so every project can read and write it.</li>
+</ol>
+</section>
+<section id="what-you-need"><h2>What you need</h2>
+<ul class="steps">
+<li>A paid Claude plan.</li>
+<li>The Claude desktop app, with one folder on your computer connected to it (in the desktop app, add a folder to the chat).</li>
+<li>ElevenLabs, only if you want an AI voice in your videos.</li>
+<li>No coding. Claude writes and explains any scripts it needs.</li>
+</ul>
+</section>
+<section id="video-editing"><h2>Having Claude edit your videos</h2>
+<p class="lead" style="margin-top:-4px">This is the routine from the T Flight editing episode. Claude does the edit in its own workspace and hands back a finished video. It doesn&#x27;t drive editing software on your computer.</p>
+<ol class="steps">
+<li>Copy your camera files into the connected folder, and tell your lead Claude what the video is about.</li>
+<li>While you record, say your notes out loud: &ldquo;cut this out,&rdquo; &ldquo;redo that one,&rdquo; &ldquo;take two.&rdquo; Claude finds them in the transcript.</li>
+<li>Claude sends back a small preview. Watch the whole thing and write down every note before you send any of them.</li>
+<li>Claude fixes everything at once and gives you the time stamp of each change, so you only check those spots.</li>
+<li>For the full-quality final, Claude writes a small script and a shortcut file for your folder (on T Flight it&#x27;s called Claude Run). You double-click it and your own computer renders the final video. It checks its own length when it&#x27;s done.</li>
+<li>Ask for the YouTube package: title options, description, chapters, tags and a pinned comment, plus a thumbnail. Tell it once which links and credits go in every description, and it keeps them.</li>
+<li>If you use an AI voice, say so in the description and turn on YouTube&#x27;s &ldquo;altered or synthetic content&rdquo; setting.</li>
+<li>Each time something goes wrong, turn the fix into a rule so it doesn&#x27;t happen again.</li>
 </ol>
 </section>
 <section id="starter-prompt"><h2>The starter prompt</h2>
